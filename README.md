@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Indiana 👋
 
-<!--
-**indianaBerney/indianaBerney** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master's student in Engineering (MSE, HES-SO), specialising in **cybersecurity**, with a strong interest in **cloud computing and applied AI**.
 
-Here are some ideas to get you started:
+- Cybersecurity: securing systems and infrastructure
+- Cloud: building and securing deployments on AWS and Azure, now learning Google Cloud
+- AI for operations: using LLMs for monitoring, troubleshooting and root-cause analysis
+- indiana.berney@emaster.hes-so.ch
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured project
+
+**[k8s-ai-monitoring](https://github.com/indianaBerney/k8s-ai-monitoring)**: an AI assistant that answers natural-language questions about a Kubernetes cluster ("How healthy is my cluster?", "Why is this pod crashing?"). It collects evidence from Prometheus, Loki and the Kubernetes API, then asks an LLM (Amazon Bedrock) to write a diagnosis. It found the correct root cause in 6 out of 6 test scenarios. Built with security in mind: read-only RBAC, IAM role instead of access keys, no secrets in Git, services reachable only through an SSH tunnel.
+
+#### Cloud course labs (private repositories)
+
+These labs were done in groups for the CloudSys course (MSE). Their repositories belong to the course organisation and stay private, but I'm happy to walk through them on request.
+
+- **RAG chatbot on AWS**: a chatbot that answers questions from a set of PDF documents. Embeddings with Amazon Bedrock (Titan), vector search with OpenSearch, chat with Claude. Deployed twice to compare approaches: on an EC2 instance, then as a Docker container on ECS with a load balancer and HTTPS, including a cost comparison.
+- **Infrastructure as Code**: deploying the same infrastructure with AWS CloudFormation and OpenTofu (Terraform). Change sets, drift detection and repair, rollback behaviour, and testing locally against an AWS emulator before deploying a security group to AWS.
