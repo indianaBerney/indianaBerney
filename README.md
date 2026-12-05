@@ -5,11 +5,14 @@ Master's student in Engineering (MSE, HES-SO), specialising in **cybersecurity**
 - Cybersecurity: securing systems and infrastructure
 - Cloud: building and securing deployments on AWS and Azure, now learning Google Cloud
 - AI for operations: using LLMs for monitoring, troubleshooting and root-cause analysis
+- Automation: building real workflows with Claude Code
 - indiana.berney@emaster.hes-so.ch
 
-#### Featured project
+#### Featured projects
 
 **[k8s-ai-monitoring](https://github.com/indianaBerney/k8s-ai-monitoring)**: an AI assistant that answers natural-language questions about a Kubernetes cluster ("How healthy is my cluster?", "Why is this pod crashing?"). It collects evidence from Prometheus, Loki and the Kubernetes API, then asks an LLM (Amazon Bedrock) to write a diagnosis. It found the correct root cause in 6 out of 6 test scenarios. Built with security in mind: read-only RBAC, IAM role instead of access keys, no secrets in Git, services reachable only through an SSH tunnel.
+
+**[moodle-planner](https://github.com/indianaBerney/moodle-planner)**: turns my Moodle deadlines into a study schedule. Claude (headless Claude Code) estimates the workload and plans sessions around my classes and appointments, Python validates every plan, and the result is exported to my calendar. It learns from my real working time. Private data stays out of Git, and Claude only gets the minimum it needs.
 
 #### Cloud course labs (private repositories)
 
