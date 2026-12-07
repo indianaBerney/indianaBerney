@@ -6,7 +6,6 @@ Master's student in Engineering (MSE, HES-SO), specialising in **cybersecurity**
 - Cloud: building and securing deployments on AWS, Azure and Google Cloud
 - AI: machine learning for security, and LLMs for monitoring and root-cause analysis
 - Automation: building real workflows with Claude Code
-- indiana.berney@emaster.hes-so.ch
 
 #### Featured projects
 
